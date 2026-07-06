@@ -84,12 +84,6 @@ $env:AI_ASSISTANT_MODE="career"
 
 在 `config.py` 中新增 `AI_ASSISTANT_MODE` 配置。当该变量设置为 `career` 时，系统提示词会切换为求职辅导助手，重点帮助用户进行简历项目描述优化、面试问题拆解和 STAR 表达整理。
 
-## 适合简历描述
-
-- 基于 Python + PySide6 + DeepSeek API 开发桌面端 AI 聊天助手，支持流式回复、多轮上下文和 Markdown 展示。
-- 封装 DeepSeek API 调用逻辑，对请求超时、网络异常、响应格式异常进行分类处理。
-- 增加求职辅导模式，通过系统提示词切换实现简历优化、项目复盘和模拟面试等垂直场景能力。
-
 ## 安全说明
 
 不要将真实 API Key 写入源码、README、截图或 issue。建议始终通过环境变量配置密钥。
